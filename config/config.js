@@ -66,9 +66,9 @@ var config = {
         ],
         [
             "./images/card-aix.png",
-            "https://github.com/j10ha0/dsh-aix-sidebar",
-            "DSH AIX Workflow Suite",
-            "面向 AI 工作流的侧边栏与文献辅助扩展（dsh-aix-sidebar / dsh-aix-literature），提升上下文检索与研发效率。"
+            "https://github.com/j10ha0/dsh-aix-literature",
+            "dsh-aix-literature",
+            "面向科研与工程阅读的 AI 文献工作流扩展，助力高效论文检索、上下文整理与智能阅读分析。"
         ],
         [
             "./images/card-live2d.png",
@@ -96,7 +96,7 @@ var config = {
             "AI Workflows",
             "<br>Agent Tooling &amp; Pipelines",
             "<p><strong>工程代理与端到端 AI 自动化工作流</strong></p>" +
-            "<p>构建 <code>dsh-remote</code>（SSH + SFTP 本地工作区镜像代理）与 <code>dsh-aix-sidebar</code> / <code>dsh-aix-literature</code> 扩展工具链，同时探索 AI 生成与前端工程结合的自动化交付管线（<code>maid-live2d-studio</code>）。</p>"
+            "<p>构建 <code>dsh-remote</code>（SSH + SFTP 本地工作区镜像代理）与 <code>dsh-aix-literature</code> AI 文献工作流扩展，同时探索 AI 生成与前端工程结合的自动化交付管线（<code>maid-live2d-studio</code>）。</p>"
         ]
     ],
 
@@ -113,8 +113,8 @@ var config = {
         ],
         [
             "2026",
-            "DSH 远程代理与 AI 扩展套件",
-            "开源 dsh-remote 远程工作区工具与 dsh-aix-sidebar / dsh-aix-literature 等 AI 工作流插件。"
+            "DSH 远程代理与 AI 文献工作流",
+            "开源 dsh-remote 远程工作区工具与 dsh-aix-literature AI 文献辅助扩展。"
         ],
         [
             "Ongoing",
