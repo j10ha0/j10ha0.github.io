@@ -74,7 +74,7 @@ $(function () {
                 e.append("<div class=\"col-md-4\">\n" +
                     "    <div class=\"porfolio-image img-raised\" data-aos=\"fade-up\"\n" +
                     "         data-aos-anchor-placement=\"top-bottom\">\n" +
-                    "        <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"点击查看详细信息\">\n" +
+                    "        <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"View details\">\n" +
                     "            <figure class=\"portfolio-section-main\">\n" +
                     "                <img src=\"" + img + "\" alt=\"Image\" />\n" +
                     "                <figcaption>\n" +
@@ -151,7 +151,7 @@ $(function () {
                 let url = config.icon[i][1];
                 let desc = config.icon[i][2];
                 $(".icon-insert").append(
-                    "<a class=\"my-tooltip\" href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"访问链接\">\n" +
+                    "<a class=\"my-tooltip\" href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Open link\">\n" +
                     "    <img src=\"" + img + "\" alt=\"\">\n" +
                     "    <span class=\"my-tooltiptext\">" + desc + "</span>\n" +
                     "</a>"
