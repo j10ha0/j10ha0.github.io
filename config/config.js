@@ -35,24 +35,12 @@ var config = {
         "<li><strong>Systems Engineering</strong>: C/C++, Python, PyTorch, and Linux internals.</li>" +
         "</ul>",
 
-    portfolio: [
+    contributions: [
         [
-            "./images/card-mlsystems.svg",
-            "https://github.com/j10ha0",
-            "ML Systems",
-            "GPU execution models, kernel optimization, and low-bit inference stacks."
-        ],
-        [
-            "./images/card-aiinfra.svg",
-            "https://github.com/j10ha0",
-            "AI Infra",
-            "Parallel computing, distributed training, and LLM serving infrastructure."
-        ],
-        [
-            "./images/card-live2d.png",
-            "https://j10ha0.github.io/maid-live2d-studio/",
-            "maid-live2d-studio",
-            "Interactive WebGL Live2D side project with 120Hz physics (Live Demo)."
+            "./images/card-contrib-dsh-remote.svg",
+            "https://github.com/flymysql/dsh-remote/pull/16",
+            "flymysql/dsh-remote · PR #16",
+            "Merged: remote file-tree copy path menu, SFTP auto-reconnect, file mtime & tree state persistence."
         ]
     ],
 
@@ -73,14 +61,14 @@ var config = {
 
     others: [
         [
+            "2026-08",
+            "flymysql/dsh-remote · PR #16",
+            "Merged open-source contribution: copy-path context menu, SFTP auto-reconnect, and remote tree fixes."
+        ],
+        [
             "Ongoing",
             "ML Systems &amp; AI Infra",
             "Focusing on inference engines, GPU systems, and distributed ML infrastructure."
-        ],
-        [
-            "2026-12",
-            "Maid Live2D Studio",
-            "Shipped an interactive WebGL Live2D side project with 120Hz wind physics."
         ]
     ],
 

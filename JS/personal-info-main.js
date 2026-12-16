@@ -27,7 +27,8 @@ $(function () {
             "text-align": "center !important",
             "background-attachment": "relative !important",
             "background-position": "center center !important",
-            "min-height": "800px",
+            "min-height": "520px",
+            "padding-bottom": "60px",
             "width": "100%",
             "background-size": "100%",
             "background-size": "cover",
@@ -60,21 +61,23 @@ $(function () {
 
 
         let row_i = 0;
-        if (config.portfolio) {
-            for (let i = 0; i < config.portfolio.length; i++) {
+        let items = config.contributions || config.portfolio;
+        if (items) {
+            let colClass = items.length <= 2 ? "col-md-6 col-lg-5" : "col-md-4";
+            for (let i = 0; i < items.length; i++) {
                 if (i % 3 == 0) {
-                    $(".portfolio-section-main-container").append("<div class=\"row\"></div>");
+                    $(".portfolio-section-main-container").append("<div class=\"row justify-content-center\"></div>");
                     row_i++;
                 }
                 let e = $(".portfolio-section-main-container .row").eq(row_i - 1);
-                let img = config.portfolio[i][0];
-                let url = config.portfolio[i][1];
-                let projectName = config.portfolio[i][2];
-                let brief = config.portfolio[i][3];
-                e.append("<div class=\"col-md-4\">\n" +
+                let img = items[i][0];
+                let url = items[i][1];
+                let projectName = items[i][2];
+                let brief = items[i][3];
+                e.append("<div class=\"" + colClass + "\">\n" +
                     "    <div class=\"porfolio-image img-raised\" data-aos=\"fade-up\"\n" +
                     "         data-aos-anchor-placement=\"top-bottom\">\n" +
-                    "        <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"View details\">\n" +
+                    "        <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"View Pull Request\">\n" +
                     "            <figure class=\"portfolio-section-main\">\n" +
                     "                <img src=\"" + img + "\" alt=\"Image\" />\n" +
                     "                <figcaption>\n" +
